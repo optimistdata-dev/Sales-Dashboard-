@@ -1,12 +1,12 @@
-# 🛒 Sales Dashboard (Excel): My First Data Project
+# Sales Dashboard: My First Data Project
 
 > **This is my first data analysis project.** I'm sharing it as it is, because it shows where I started. I've been building on these skills since, and the [What I'd Do Differently](#-what-id-do-differently-today) section shows how I'd approach it now, as at December, 2026.
 
-![Dashboard overview](images/dashboard-overview.png)
+<img src="Dashboard.png" width="800">
 
 ---
 
-## 🎯 Business Question
+## Business Question
 
 > **What drives revenue in this software and templates business, and where should it focus?**
 
@@ -20,7 +20,7 @@ I broke it into five questions:
 
 ---
 
-## 📊 Headline Numbers
+## KPIs
 
 | Orders | Units sold | Gross revenue | Net revenue | Avg. order value | Discounts given |
 |:---:|:---:|:---:|:---:|:---:|:---:|
@@ -59,7 +59,18 @@ I broke it into five questions:
 - **Charts:** Monthly Revenue, Revenue by Regions, Revenue by Products, Revenue by Segment, Quantity Ordered by Region, Orders by Segment
 - **15 PivotTables** powering the charts
 
-![Filtered view](images/dashboard-filtered.png)
+<img src="Jan.png" width="200">
+<img src="Feb.png" width="200">
+<img src="Mar.png" width="200">
+<img src="Apr.png" width="200">
+<img src="May.png" width="200">
+<img src="Jun.png" width="200">
+<img src="Jul.png" width="200">
+<img src="Aug.png" width="200">
+<img src="Sep.png" width="200">
+<img src="Oct.png" width="200">
+<img src="Nov.png" width="200">
+<img src="Dec.png" width="200">
 
 ---
 
@@ -112,8 +123,8 @@ Being honest about a first project is part of learning, so here is what I'd impr
 
 **I'm Ismail Adelakun**, a graduate of biochemistry who also holds a Postgraduate Diploma in Education. I'm building a career in data analysis.
 
-- 💼 LinkedIn: 
-- 🐦 X: [your-handle]
-- 📧 Email: [your-email]
+-  LinkedIn: https://www.linkedin.com/in/ismail-ademola-adelakun
+-  X: x.com/optimistdata
+-  Email: ismailademola 
 
-*I'm pen to data analysis roles and freelance projects. Let's connect!*
+*I'm open to data analysis roles and freelance projects. Let's connect!*
